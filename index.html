@@ -186,8 +186,8 @@
         <p>
             With the definition of SLAMS established, we can discuss how these technologies are deployed across a wide range of systems. One use of this technology is in search and rescue, these types of applications perfectly demonstrate the usefulness of this technology, as in situation which emergency services would struggle to help people UAV’s can be used in place of humans (Muhammad Wicaksono and Shin, S.Y. (2025)). One major hurdle that arises in search and rescue operations is time constraints, as when there's an emergency e.g someone stuck or injured, every second matters. UAVs can be used in these operations to scout ahea d, allowing the rescuers to plan more efficiently and optimise search coordination by clearing large areas of land to avoid wasting time (Piatt, L. (2023)). <br>
             <form>
-                <Label>How many countries allow robotaxis?<Label>
-                <input type = "number" id = questionrobotaxis placeholder="Only numbers">
+                <Label>How many countries allow robotaxis?</Label>
+                <input type = "number" id = "questionrobotaxis" placeholder="Only numbers" onchange="question()">
             	<Label id = "Results"></Label>
             </form>
             
@@ -206,15 +206,15 @@ The use cases for UAVs span much further than search and rescue, robotaxis and o
 
         <h3 id="References">References</h3>
         <div id = "references">
-Abi Royen (2025). What are sensors? A comprehensive guide to their types, functions, and applications. [online] Abi Royen | Automation Build Innovation Reliable Operations for Your Engineering Network. Available at: https://abiroyen.com/what-are-sensors/ [Accessed 18 Oct. 2026]. <br> <br>
-Cameron, A. (2021). Inside the ingenuity helicopter: Teamwork on Mars. [online] Inside Unmanned Systems. Available at: https://insideunmannedsystems.com/inside-the-ingenuity-helicopter-teamwork-on-mars/ [Accessed 31 Oct. 2026].<br> <br>
-GPS-Denied autonomous underground mining systems. [online] Stratum | Envisioning. Available at: https://www.envisioning.com/research/stratum/canada__gps-denied-autonomous-mining-systems [Accessed 20 Nov. 2026]. <br> <br>
-Flyability (n.d.). Improved stockpile measurement at salt mine with Elios 3 drone. [online] Flyability. Available at: https://www.flyability.com/casestudies/stockpile-measurement-drone [Accessed 21 Nov. 2026].<br> <br>
-MathWorks (n.d.). What is SLAM (simultaneous localization and mapping) – MATLAB & simulink. [online] www.mathworks.com. Available at: https://www.mathworks.com/discovery/slam.html [Accessed 17 Oct. 2026]. <br> <br>
-McMinn, E. (2024). Navigate without limits: Understanding GPS-Denied drones. [online] Flyability.com. Available at: https://www.flyability.com/blog/gps-denied-drone [Accessed 21 Nov. 2026]. <br> <br>
-Muhammad Wicaksono and Shin, S.Y. (2025). GO-SLAM: GPS-aided visual inertial SLAM for adaptive UAV navigation in outdoor-indoor environments. IEEE Transactions on Instrumentation and Measurement, [online] pp.1–1. doi:10.1109/tim.2025.3538081.<br> <br>
-NASA Jet Propulsion Laboratory (JPL). (2020). Ingenuity. [online] Available at: https://www.jpl.nasa.gov/missions/ingenuity/ [Accessed 5 Nov. 2026]. <br> <br>
-Piatt, L. (2023). Overcoming search and rescue challenges. [online] Rigging Lab Academy. Available at: https://rigginglabacademy.com/overcoming-search-rescue-challenges/ [Accessed 31 Oct. 2026].<br> <br>
+Abi Royen (2025). What are sensors? A comprehensive guide to their types, functions, and applications. [online] Abi Royen | Automation Build Innovation Reliable Operations for Your Engineering Network. Available at: <a href = "https://abiroyen.com/what-are-sensors/">https://abiroyen.com/what-are-sensors/ </a>[Accessed 18 Oct. 2026]. <br> <br>
+Cameron, A. (2021). Inside the ingenuity helicopter: Teamwork on Mars. [online] Inside Unmanned Systems. Available at: <a href = "https://insideunmannedsystems.com/inside-the-ingenuity-helicopter-teamwork-on-mars/">https://insideunmannedsystems.com/inside-the-ingenuity-helicopter-teamwork-on-mars/ </a>[Accessed 31 Oct. 2026].<br> <br>
+GPS-Denied autonomous underground mining systems. [online] Stratum | Envisioning. Available at: <a href = "https://www.envisioning.com/research/stratum/canada__gps-denied-autonomous-mining-systems">https://www.envisioning.com/research/stratum/canada__gps-denied-autonomous-mining-systems </a> [Accessed 20 Nov. 2026]. <br> <br>
+Flyability (n.d.). Improved stockpile measurement at salt mine with Elios 3 drone. [online] Flyability. Available at: <a href = "https://www.flyability.com/casestudies/stockpile-measurement-drone">https://www.flyability.com/casestudies/stockpile-measurement-drone </a> [Accessed 21 Nov. 2026].<br> <br>
+MathWorks (n.d.). What is SLAM (simultaneous localization and mapping) – MATLAB & simulink. [online] www.mathworks.com. Available at: <a href = "https://www.mathworks.com/discovery/slam.html">https://www.mathworks.com/discovery/slam.html </a>[Accessed 17 Oct. 2026]. <br> <br>
+McMinn, E. (2024). Navigate without limits: Understanding GPS-Denied drones. [online] Flyability.com. Available at: <a href = ">https://www.flyability.com/blog/gps-denied-drone">https://www.flyability.com/blog/gps-denied-drone </a> [Accessed 21 Nov. 2026]. <br> <br>
+Muhammad Wicaksono and Shin, S.Y. (2025). GO-SLAM: GPS-aided visual inertial SLAM for adaptive UAV navigation in outdoor-indoor environments. IEEE Transactions on Instrumentation and Measurement, [online] <a href = "pp.1–1. doi:10.1109/tim.2025.3538081">pp.1–1. doi:10.1109/tim.2025.3538081.</a><br> <br>
+NASA Jet Propulsion Laboratory (JPL). (2020). Ingenuity. [online] Available at: <a href = "https://www.jpl.nasa.gov/missions/ingenuity/">https://www.jpl.nasa.gov/missions/ingenuity/ </a>[Accessed 5 Nov. 2026]. <br> <br>
+Piatt, L. (2023). Overcoming search and rescue challenges. [online] Rigging Lab Academy. Available at:<a href = "https://rigginglabacademy.com/overcoming-search-rescue-challenges/"> https://rigginglabacademy.com/overcoming-search-rescue-challenges/ </a>[Accessed 31 Oct. 2026].<br> <br>
         </div>
         <script>
         function question() {
@@ -232,7 +232,7 @@ Piatt, L. (2023). Overcoming search and rescue challenges. [online] Rigging Lab 
            }
         
         }
-
+        
         </script>
        
 			
